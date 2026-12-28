@@ -1,0 +1,42 @@
+target/
+dependency-reduced-pom.xml
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+*.log
+.ssh-server/
+
+# Environment and local configs
+.env
+.env.*
+!.env.example
+port.toml
+*.local
+
+# Keys, certificates and serialized host keys
+*.pem
+*.key
+*.pub
+*.p12
+*.pfx
+*.crt
+*.jks
+*.keystore
+*.ser
+authorized_keys
+keys/
+
+# Databases, dumps and backups
+*.db
+*.sqlite
+*.sqlite3
+*.dump
+*.sql
+backups/
+
+# IDE and OS files
+.vscode/
+.DS_Store
+Thumbs.db
